@@ -1,6 +1,6 @@
-# OVERVIEW
+# Overview
 This document will go over how to use the system. We will begn with how to assemble the system that we used. Next, we will explain how to turn on the system to run. Finally, we will explain how to edit the software. 
-# ASSEMBLY
+# Assembly
 ## Chassis
 Before your UAV can fly, you need to build it. In our project, we used an F550 Flamewheel, but you should feel free to use any chassis and propulsion system you would like. Build the drone per the instructions. Something you should keep in mind is the electrical system for supplying power to the PYNQ board (5v USB or 9v barrel plug) and the RC Receiver (5v for us).
 ## RC Receiver
