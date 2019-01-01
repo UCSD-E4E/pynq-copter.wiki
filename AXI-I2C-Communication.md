@@ -28,3 +28,7 @@ Do note that if you are trying to use Jupyter Notebooks to interact with the AXI
 https://www.xilinx.com/support/documentation/ip_documentation/axi_iic/v2_0/pg090-axi-iic.pdf
 https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280_DS001-12.pdf
 https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf
+
+*** 
+Written by Zain Merchant  
+Modified by Brennan Cain
