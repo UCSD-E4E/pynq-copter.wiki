@@ -22,3 +22,7 @@ If you still need to understand how PID controllers work, there are plenty of re
 https://www.cds.caltech.edu/~murray/courses/cds101/fa02/caltech/astrom-ch6.pdf
 https://www.csimn.com/CSI_pages/PIDforDummies.html
 http://www.ni.com/white-paper/3782/en/
+
+***
+Written by Indira Avendano and Zain Merchant  
+Modified by Brennan Cain
