@@ -49,6 +49,7 @@ Per FAA Part 107, as well as common sense, you should check that your controller
    1. With the Kill switch allowing motor output, make sure moving the stick left leads to the UAV yawing left.
    2. Test right and then turn off.
 # FLYING
-1. Drop thrust, disable kill switch, and be safe. Stay within your limits. 
-DISCLAIMER
+Drop thrust, disable kill switch, and be safe. Stay within your limits.  
+
+# DISCLAIMER
 *THE AUTHORS OF THIS SOFTWARE ARE NOT RESPONSIBLE FOR ANY DAMAGE OR INJURY TO PERSON OR PROPERTY THAT MAY OCCUR AS A RESULT OF THE USE OF THIS SYSTEM, EITHER PROPER OR IMPROPER. THIS IS AN EXPERIMENTAL SYSTEM AND SHOULD BE TREATED WITH CARE.*
