@@ -7,4 +7,4 @@ To begin your instruction, we would recommend first creating example IP cores th
 # Teaching Controls
 
 ***
-Created by Brennan Cain
+Written by Brennan Cain
