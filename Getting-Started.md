@@ -81,5 +81,5 @@ Remember, if you make any future updates to your local copy of the pynq-copter r
 # Additional Notes
 
 ***
-Created by Indira Avendano
+Written by Indira Avendano  
 Modified by Brennan Cain
